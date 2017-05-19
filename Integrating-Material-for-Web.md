@@ -2,7 +2,7 @@ This short tutorial will walk you through getting Angular's Material package set
 
 - Author: [Sean Perkins](https://github.com/sean-perkins)
 - Difficulty: Beginner
-- Time: 2 Minutes
+- Time: 1 minute, 26 seconds
 - Youtube Walkthrough: [Video Link](https://youtu.be/8436X2g1z94)
 
 ## Install `@angular/material`
