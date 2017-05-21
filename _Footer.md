@@ -1,0 +1,1 @@
+<p align="center">Built with <img src="http://mobileagility.com/assets/images/email-heart.svg" width="16px;" /> by <a href="https://www.meetmaestro.com">Maestro</a>.</p>
