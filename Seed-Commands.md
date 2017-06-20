@@ -8,7 +8,8 @@
 |`nativescript`|`npm run ios.phone`|Runs the NativeScript iOS project, using `.phone` templates|
 |`nativescript`|`npm run android`|Runs the NativeScript Android project (default: tablet)|
 |`nativescript`|`npm run android.phone`|Runs the NativeScript Android project, using `.phone` templates|
-|`nativescript`|`npm run livesync`|Runs a Livesync-like development task to live-reload your simulator (beta)|
+|`nativescript`|`npm run livesync`|Runs a Livesync-like development task to live-reload your simulator for tablet templates (beta)|
+|`nativescript`|`npm run livesync.phone`|Runs a Livesync-like development task to live-reload your simulator for phone templates (beta)|
 |`nativescript`|`npm run start-ios-bundle`|Runs the iOS bundle using Webpack|
 |`nativescript`|`npm run build-ios-bundle`|Builds the iOS app using Webpack|
 |`nativescript`|`npm run android-ios-bundle`|Runs the Android bundle using Webpack|
