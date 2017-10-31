@@ -1,1 +1,1 @@
-<p align="center">Built with <img src="http://mobileagility.com/assets/images/email-heart.svg" width="16px;" /> by <a href="https://www.meetmaestro.com">Maestro</a>.</p>
+<p align="center">Built with <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Symbolic_Love_Heart.svg/2000px-Symbolic_Love_Heart.svg.png" width="16px;" /> by <a href="https://www.meetmaestro.com">Maestro</a>.</p>
